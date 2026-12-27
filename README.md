@@ -9,6 +9,8 @@
 
 ---
 
+Mix Gain Assistant provides measured mix-bus gain staging, technical LUFS group balance, true-peak and integrated LUFS track normalization, and isolated-peak reporting.
+
 ## Features
 
 - Gain-stage a selected mix bus toward a configurable true-peak target; preserve existing balance or use technical group balancing.
