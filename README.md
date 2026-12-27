@@ -1,30 +1,46 @@
-# Mix Gain Assistant
+<p align="center">
+  <img src="icon.png" alt="Mix Gain Assistant icon" width="128">
+</p>
 
-A standalone LUNA Add On for technical gain staging and initial mix balance. Works independently or as the next step after [Mix Project Organizer](https://github.com/LowLandsWave/Mix-Project-Organizer).
+<h1 align="center">Mix Gain Assistant</h1>
+<p align="center">Establish a measured, technically balanced starting point for your mix.</p>
+<p align="center"><b>LowLandsWave · LUNA Add Ons</b> · Utility</p>
+<p align="center"><a href="https://github.com/LowLandsWave/Mix-Gain-Assistant/releases/latest"><b>Download latest release</b></a> · <a href="https://github.com/LowLandsWave/Mix-Gain-Assistant/issues">Report an issue</a></p>
 
-## Download and install
-
-Get the latest **.lunaaddon** from [Releases](https://github.com/LowLandsWave/Mix-Gain-Assistant/releases/latest) and open it with LUNA. Alternatively, in LUNA Settings > Add Ons > Import, paste this repository URL:
-
-https://github.com/LowLandsWave/Mix-Gain-Assistant
-
-Requires Universal Audio LUNA 3.1.4 or newer on macOS. No external helper or additional plug-in is required. Open a session and select **Add Ons > Mix Gain Assistant**. The Add On opens in its own resizable window.
+---
 
 ## Features
 
-- **Mix Gain Staging:** measure a selected mix bus and prepare a common gain adjustment to a configurable true-peak target (default −6 dBTP).
-- **Auto Balance (LUFS):** establish a technical starting balance between instrument categories, using adjustable relative loudness offsets and retaining relative levels inside groups.
-- **Track Normalization:** normalize selected audio tracks to a true-peak or integrated LUFS target.
-- **Peak strategy:** use a hard peak target or ignore a limited number of isolated peaks. The peak-repair report flags exceeding regions for manual attention.
-- Four interface languages and a fixed setup area with a scrollable track list.
-- Optional handoff from Mix Project Organizer 4.1.0, including automatic read-only analysis. Gain changes require explicit action.
+- Gain-stage a selected mix bus toward a configurable true-peak target; preserve existing balance or use technical group balancing.
+- Normalize selected tracks to true peak or integrated LUFS.
+- Use LUFS category balance with a common mix target and verification renders.
+- Optionally ignore a small number of isolated peaks and report their locations for manual repair.
+- Choose Quick or Detailed analysis, with a separate peak-region report.
 
-## Important
+## Installation
 
-Use analysis as a technical starting point, not a finished artistic mix. In the isolated-peak mode, actual peaks can exceed the representative target; inspect and repair them manually. True peak is estimated, not a certified meter. Save your session before applying changes. Read the English and Dutch documentation included in the package for details.
+1. Download the `Mix-Gain-Assistant-2.7.2.lunaaddon` file from the [latest release](https://github.com/LowLandsWave/Mix-Gain-Assistant/releases/latest).
+2. Open it with Universal Audio LUNA and confirm installation or replacement.
+3. Start the add-on as described below.
 
-## Compatibility and privacy
+**Requirements:** LUNA 3.1.4 or newer. Tested on macOS only. No external helper or server is required. Updating an add-on can reset locally saved add-on preferences.
 
-Tested in LUNA on macOS, including the Organizer handoff and independent reopening. Not yet verified on a second Mac. No personal audio, templates, credentials, settings or fixed user paths are bundled. The LUNA Builder SDK license and notices are included in the Add On.
+## Workflow
 
-Independent community project; not an official Universal Audio product.
+1. Open a LUNA project and choose Add Ons > Windows > Mix Gain Assistant.
+2. Select the measurement bus, desired method, targets, and tracks, then analyze.
+3. Review proposed changes and apply/verify only when ready.
+
+**Note:** True peak is estimated; isolated-peak mode is not a hard peak ceiling. Nonlinear mix processing can prevent convergence. Always check the final rendered measurement.
+
+## Current release · 2.7.2
+
+Faster analysis modes, shared console controls, improved decimal input and a new original icon.
+
+All audio and project processing occurs locally. Review changes and keep a project backup before applying processing. This independent add-on is not affiliated with or endorsed by Universal Audio.
+
+## The LowLandsWave LUNA collection
+
+[Mix Project Organizer](https://github.com/LowLandsWave/Mix-Project-Organizer) · [Send Mixer](https://github.com/LowLandsWave/Send-Mixer)
+
+---
